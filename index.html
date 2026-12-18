@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrintLocker | Commercial Printing Services in Los Angeles</title>
+  <meta name="description" content="Explore commercial printing services in Los Angeles from PrintLocker, including brochures, postcards, flyers, catalogs, business stationery, promotional products, signs, and custom packaging.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#142c45">
+  <style>
+    :root {
+      --navy: #142c45;
+      --navy-deep: #0d1d30;
+      --teal: #43b9aa;
+      --teal-dark: #087f78;
+      --ink: #263746;
+      --muted: #637381;
+      --pale: #f1f7f6;
+      --line: #e1e8eb;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.7; background: var(--white); }
+    a { text-decoration: none; }
+    .container { width: min(1160px, 90%); margin: auto; }
+    header { background: var(--navy); color: var(--white); }
+    .header-inner { min-height: 78px; display: flex; justify-content: space-between; align-items: center; gap: 22px; }
+    .logo { color: var(--white); font-size: 28px; font-weight: 800; letter-spacing: -.8px; }
+    .logo span, .footer-logo span { color: var(--teal); }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+    nav a { color: #eef4f7; font-size: 14px; font-weight: 600; }
+    nav a:hover, footer a:hover { color: var(--teal); }
+    .nav-cta { color: var(--navy-deep); background: var(--teal); padding: 10px 17px; border-radius: 4px; font-weight: 700; font-size: 13px; }
+    .hero { color: var(--white); background: linear-gradient(118deg, #122940 0%, #244f65 100%); padding: 88px 0 84px; }
+    .hero-copy { max-width: 850px; }
+    .eyebrow { color: var(--teal-dark); font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+    .hero .eyebrow { color: #72d6c9; }
+    h1 { font-size: clamp(34px, 5vw, 51px); line-height: 1.13; max-width: 850px; margin-bottom: 22px; letter-spacing: -.8px; }
+    .hero p { color: #e0eaf0; max-width: 760px; font-size: 16px; margin-bottom: 14px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-block; padding: 12px 22px; border-radius: 4px; font-size: 14px; font-weight: 700; transition: .2s ease; }
+    .btn-primary { background: var(--teal); color: var(--navy-deep); }
+    .btn-primary:hover { background: #70d4c8; transform: translateY(-2px); }
+    .btn-outline { color: var(--white); border: 1px solid #dce8ee; }
+    .btn-outline:hover { background: var(--white); color: var(--navy); }
+    .intro-band { background: var(--pale); padding: 25px 0; text-align: center; color: #425b66; }
+    .intro-band p { max-width: 930px; margin: auto; font-size: 15px; }
+    section { padding: 72px 0; }
+    .section-head { text-align: center; max-width: 780px; margin: 0 auto 38px; }
+    .section-head h2, .about h2, .contact h2 { color: var(--navy); font-size: clamp(27px, 3.5vw, 35px); line-height: 1.25; margin-bottom: 13px; }
+    .section-head p { color: var(--muted); font-size: 15px; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .service-card { border: 1px solid var(--line); border-radius: 7px; padding: 24px; background: #fff; transition: .2s ease; display: flex; flex-direction: column; }
+    .service-card:hover { border-color: var(--teal); box-shadow: 0 9px 24px rgba(20,44,69,.08); transform: translateY(-3px); }
+    .tag { align-self: flex-start; color: var(--teal-dark); background: #e8f5f3; padding: 3px 9px; border-radius: 3px; font-size: 11px; font-weight: 800; letter-spacing: .5px; margin-bottom: 13px; }
+    .service-card h3 { color: var(--navy); font-size: 19px; line-height: 1.35; margin-bottom: 10px; }
+    .service-card p { color: var(--muted); font-size: 14px; margin-bottom: 17px; flex: 1; }
+    .service-card a { color: var(--teal-dark); font-size: 13px; font-weight: 800; }
+    .service-card a:hover { color: var(--navy); text-decoration: underline; }
+    .applications { background: #f3f7f8; }
+    .application-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .application-card { background: #fff; border-left: 4px solid var(--teal); border-radius: 5px; padding: 25px 27px; }
+    .application-card h3 { color: var(--navy); font-size: 18px; margin-bottom: 8px; }
+    .application-card p { color: var(--muted); font-size: 14px; }
+    .process { background: var(--navy); color: #fff; }
+    .process .section-head h2 { color: #fff; }
+    .process .section-head p { color: #d4e0e8; }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .step-card { border-top: 2px solid var(--teal); padding: 22px 12px 0; }
+    .step-number { color: var(--teal); font-size: 29px; font-weight: 800; margin-bottom: 8px; }
+    .step-card h3 { font-size: 17px; margin-bottom: 8px; }
+    .step-card p { color: #d4e0e8; font-size: 14px; }
+    .benefit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .benefit-card { background: var(--pale); border-radius: 6px; padding: 23px 20px; }
+    .benefit-card h3 { color: var(--navy); font-size: 17px; margin-bottom: 8px; }
+    .benefit-card p { color: var(--muted); font-size: 14px; }
+    .about { background: #f3f7f8; }
+    .about-copy { max-width: 900px; margin: auto; }
+    .about-copy p { color: #586875; font-size: 15px; margin-bottom: 15px; }
+    .text-link { display: inline-block; color: var(--teal-dark); font-weight: 800; margin-top: 5px; }
+    .contact { background: #e8f4f2; text-align: center; }
+    .contact-copy { max-width: 760px; margin: 0 auto; }
+    .contact-copy > p { color: #566875; margin-bottom: 22px; }
+    .contact-details { margin: 22px 0; }
+    .contact-details p { margin: 8px 0; color: #344c59; }
+    .contact-details a { color: var(--teal-dark); font-weight: 700; }
+    footer { background: var(--navy-deep); color: #c7d2dc; padding: 46px 0 20px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 35px; margin-bottom: 32px; }
+    .footer-logo { color: #fff; font-size: 26px; font-weight: 800; margin-bottom: 12px; }
+    footer h3 { color: #fff; font-size: 17px; margin-bottom: 13px; }
+    footer p, footer li, footer a { font-size: 13px; }
+    footer p { color: #c7d2dc; }
+    footer ul { list-style: none; }
+    footer li { margin-bottom: 8px; }
+    footer a { color: #c7d2dc; }
+    .copyright { border-top: 1px solid #304357; text-align: center; padding-top: 18px; color: #aebdca; font-size: 12px; }
+    @media (max-width: 900px) {
+      .header-inner { padding: 16px 0; flex-direction: column; }
+      .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .benefit-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 620px) {
+      .hero { padding: 62px 0; }
+      section { padding: 54px 0; }
+      nav { justify-content: center; gap: 12px 16px; }
+      nav a { font-size: 12px; }
+      .service-grid, .application-grid, .benefit-grid, .process-grid, .footer-grid { grid-template-columns: 1fr; }
+      .service-card { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="#home" aria-label="PrintLocker home">Print<span>Locker</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Printing Services</a>
+      <a href="#applications">Business Uses</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#services">Explore Print Products</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-copy">
+      <div class="eyebrow">Commercial Printing in Los Angeles</div>
+      <h1>Print Solutions That Help Los Angeles Businesses Make Their Mark</h1>
+      <p>Printed materials give businesses a practical way to introduce their services, share information, present products, and stay connected with customers. PrintLocker offers a broad selection of commercial printing products for businesses and organizations in Los Angeles.</p>
+      <p>Explore marketing materials, corporate stationery, promotional merchandise, signs, and custom packaging for a variety of business needs.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#services">Browse Printing Services</a>
+        <a class="btn btn-outline" href="https://printlocker.com/">Visit PrintLocker</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="intro-band">
+    <div class="container">
+      <p>From a customer-facing brochure to branded packaging and event displays, discover print products that help communicate your business message across Los Angeles.</p>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Explore the Collection</div>
+        <h2>Printing Services for Los Angeles Businesses</h2>
+        <p>Choose from a range of printed products for promotion, business communication, product presentation, and brand visibility. Each service below links to its dedicated PrintLocker page.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card"><span class="tag">MARKETING</span><h3>Custom Brochure Printing</h3><p>Introduce your company, explain your services, or highlight a product range with brochures that organize key information into an easy-to-share printed format.</p><a href="https://printlocker.com/brochures-printing/los-angeles/">Explore brochure printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">DIRECT MAIL</span><h3>Postcard Printing</h3><p>Share announcements, invitations, offers, and campaign messages through postcards designed for direct mail and other customer outreach activities.</p><a href="https://printlocker.com/postcards-printing/los-angeles/">Explore postcard printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PROMOTION</span><h3>Flyer Printing</h3><p>Put promotions and important updates into circulation with flyers for product launches, local campaigns, events, and business announcements.</p><a href="https://printlocker.com/flyers-printing/los-angeles/">Explore flyer printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PRODUCT GUIDES</span><h3>Catalog Printing</h3><p>Bring product details, descriptions, specifications, and collections together in a printed catalog that customers can browse at their convenience.</p><a href="https://printlocker.com/catalogs-printing/los-angeles/">Explore catalog printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PUBLICATIONS</span><h3>Booklet Printing</h3><p>Present longer-form information in a compact publication. Booklets can be used for company profiles, guides, programs, instructions, and educational materials.</p><a href="https://printlocker.com/booklets-printing/los-angeles/">Explore booklet printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">BRANDING</span><h3>Custom Sticker Printing</h3><p>Add branded details to products, packages, and promotional materials with stickers that can carry a logo, design, message, or product information.</p><a href="https://printlocker.com/stickers-printing/los-angeles/">Explore sticker printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">DISPLAY</span><h3>Signs and Banners Printing</h3><p>Communicate messages in visible formats for business spaces, exhibitions, events, and promotional displays with printed signs and banners.</p><a href="https://printlocker.com/signs-banners-printing/los-angeles/">Explore signs and banners printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">STATIONERY</span><h3>Letterhead Printing</h3><p>Give proposals, letters, and official correspondence a consistent company identity with professionally presented branded letterheads.</p><a href="https://printlocker.com/letterheads-printing/los-angeles/">Explore letterhead printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">CORPORATE</span><h3>Presentation Folder Printing</h3><p>Keep proposals, sales materials, and company documents organized in presentation folders that bring a branded finish to client meetings.</p><a href="https://printlocker.com/presentation-folders-printing/los-angeles/">Explore presentation folder printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">APPAREL</span><h3>Custom T-Shirt Printing</h3><p>Create branded apparel for teams, staff, promotional activities, and company events with custom printed t-shirts.</p><a href="https://printlocker.com/t-shirts-printing/los-angeles/">Explore t-shirt printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">MAILING</span><h3>Envelope Printing</h3><p>Carry your company identity through everyday correspondence with printed envelopes for letters, invoices, statements, and business mail.</p><a href="https://printlocker.com/envelopes-printing/los-angeles/">Explore envelope printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">ADVERTISING</span><h3>Poster Printing</h3><p>Display campaign messages, event details, announcements, and advertisements in a larger printed format for business and public spaces.</p><a href="https://printlocker.com/posters-printing/los-angeles/">Explore poster printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">MERCHANDISE</span><h3>Custom Mug Printing</h3><p>Personalize drinkware with company branding, artwork, or messages for promotional merchandise, business gifts, and special events.</p><a href="https://printlocker.com/mugs-printing/los-angeles/">Explore mug printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PROMOTIONAL PRODUCTS</span><h3>Tote Bag Printing</h3><p>Put your visual identity on a useful carry item with custom tote bags for retail, promotional distribution, exhibitions, and branded merchandise.</p><a href="https://printlocker.com/tote-bags-printing/los-angeles/">Explore tote bag printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">BRAND RECALL</span><h3>Magnet Printing</h3><p>Share a business name, contact information, or promotional design on printed magnets for customer giveaways and everyday brand visibility.</p><a href="https://printlocker.com/magnets-printing/los-angeles/">Explore magnet printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">BUSINESS IDENTITY</span><h3>Business Card Printing</h3><p>Make it easy to exchange professional contact details with business cards for meetings, networking, client introductions, and company events.</p><a href="https://printlocker.com/business-cards-printing/los-angeles/">Explore business card printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PACKAGING</span><h3>Custom Box Printing</h3><p>Present products in boxes that carry your brand identity and support the way items are packaged, displayed, and delivered to customers.</p><a href="https://printlocker.com/custom-boxes-printing/los-angeles/">Explore custom box printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">GREETING &amp; OCCASIONS</span><h3>Greeting Card Printing</h3><p>Send thoughtful messages for seasonal occasions, customer appreciation, business celebrations, invitations, and personal milestones.</p><a href="https://printlocker.com/greeting-cards-printing/los-angeles/">Explore greeting card printing in Los Angeles →</a></article>
+        <article class="service-card"><span class="tag">PRODUCT PRESENTATION</span><h3>Custom Packaging Printing</h3><p>Coordinate packaging with your visual identity through printed solutions that help introduce products and create a recognizable presentation.</p><a href="https://printlocker.com/custom-packaging-printing/los-angeles/">Explore custom packaging printing in Los Angeles →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="applications" id="applications">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Where Print Fits In</div>
+        <h2>Printed Materials for Different Business Activities</h2>
+        <p>The purpose of a print project can vary by audience and setting. Consider how different formats can support your business communication in Los Angeles.</p>
+      </div>
+      <div class="application-grid">
+        <article class="application-card"><h3>Marketing and Customer Outreach</h3><p>Brochures, postcards, flyers, and posters give businesses practical formats for sharing offers, introducing services, and communicating campaign information.</p></article>
+        <article class="application-card"><h3>Corporate Communication</h3><p>Business cards, letterheads, envelopes, and presentation folders help keep printed correspondence and client-facing documents consistent.</p></article>
+        <article class="application-card"><h3>Product Information and Packaging</h3><p>Catalogs, booklets, stickers, custom boxes, and packaging can organize product details and contribute to a cohesive product presentation.</p></article>
+        <article class="application-card"><h3>Events and Promotional Merchandise</h3><p>Banners, signs, posters, t-shirts, tote bags, mugs, and magnets offer options for event displays and branded promotional materials.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Planning a Print Project</div>
+        <h2>A Straightforward Way to Get Started</h2>
+        <p>Gather the main details of your project before contacting the PrintLocker team about your printing requirements.</p>
+      </div>
+      <div class="process-grid">
+        <article class="step-card"><div class="step-number">01</div><h3>Choose a Product</h3><p>Browse the available categories and identify the printed item that fits your intended use.</p></article>
+        <article class="step-card"><div class="step-number">02</div><h3>Prepare the Details</h3><p>Consider the size, quantity, material, artwork, and finishing preferences for your project.</p></article>
+        <article class="step-card"><div class="step-number">03</div><h3>Request a Quote</h3><p>Share your specifications with PrintLocker to discuss pricing and available options.</p></article>
+        <article class="step-card"><div class="step-number">04</div><h3>Review the Project</h3><p>Confirm the agreed project details and coordinate the next steps with the team.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">The PrintLocker Approach</div>
+        <h2>Printing Options for Los Angeles Businesses</h2>
+        <p>Explore a broad product range and get in touch to discuss the details that matter to your print project.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><h3>Broad Product Range</h3><p>Explore marketing print, business stationery, promotional items, signage, and packaging in one place.</p></article>
+        <article class="benefit-card"><h3>Project-Based Choices</h3><p>Discuss product sizes, quantities, paper or material choices, and finishing based on your needs.</p></article>
+        <article class="benefit-card"><h3>Business Applications</h3><p>Find formats for customer communication, product information, promotional campaigns, and company use.</p></article>
+        <article class="benefit-card"><h3>Online Enquiries</h3><p>Review products online and contact the team to share specifications or request a quote.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-copy">
+      <div class="eyebrow">About the Company</div>
+      <h2>Get to Know PrintLocker</h2>
+      <p>PrintLocker offers commercial printing products for businesses and individuals looking for materials used in marketing, business communication, product presentation, and promotion. Its range includes brochures, postcards, catalogs, stationery, signs, promotional merchandise, and custom packaging.</p>
+      <p>Different projects call for different formats and specifications. A business may need printed materials to explain its services, organize product information, communicate with customers, or present packaged goods. Exploring the available product categories is a useful first step in deciding what to print.</p>
+      <p>Customers in Los Angeles can browse the website, review relevant product information, and contact the PrintLocker team with project details or quote requests.</p>
+      <a class="text-link" href="https://printlocker.com/">Visit the official PrintLocker website →</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-copy">
+      <div class="eyebrow">Contact PrintLocker</div>
+      <h2>Have a Printing Project in Los Angeles?</h2>
+      <p>Whether you are planning marketing materials, business stationery, promotional products, or custom packaging, contact PrintLocker to discuss your requirements and request a quote.</p>
+      <div class="contact-details">
+        <p><strong>Phone:</strong> <a href="tel:+18447562537">+1 (844) 756-2537</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/13102699526">+1 (310) 269-9526</a></p>
+        <p><strong>Email:</strong> <a href="mailto:order@printlocker.com">order@printlocker.com</a></p>
+        <p><strong>Website:</strong> <a href="https://printlocker.com/">printlocker.com</a></p>
+      </div>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-primary" href="https://printlocker.com/">Visit PrintLocker</a>
+        <a class="btn btn-outline" style="color:#142c45;border-color:#142c45" href="mailto:order@printlocker.com">Email the Team</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Print<span>Locker</span></div>
+        <p>Commercial printing products for marketing, business communication, promotional use, signage, and packaging in Los Angeles.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Printing Services</a></li>
+          <li><a href="#applications">Business Uses</a></li>
+          <li><a href="#about">About PrintLocker</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+18447562537">+1 (844) 756-2537</a></li>
+          <li><a href="mailto:order@printlocker.com">order@printlocker.com</a></li>
+          <li><a href="https://wa.me/13102699526">WhatsApp</a></li>
+          <li><a href="https://printlocker.com/">Official Website</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 PrintLocker. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>

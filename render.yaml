@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: printlocker-web2
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
